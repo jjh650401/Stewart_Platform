@@ -1,0 +1,3 @@
+{
+  "install": "set -euo pipefail; if command -v apt-get >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb libxcb-cursor0 libxcb-shape0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-xinerama0; fi; [ -d .venv ] || python3 -m venv .venv; .venv/bin/pip install --no-input --upgrade pip; .venv/bin/pip install --no-input -r requirements.txt"
+}
